@@ -1,4 +1,4 @@
-Design an electronic flower which is able to bloom. the middle part of the flower should be able to rotate . The electronic flower should have on and off switch, when switch is turned ON it should be able to rotate and bloom. The periphery and the petals of the flower should be decorated with lights and glitters. The light should glow when switch is turned on. The petals and stem of the flower should be made up of paper with the help of 3D printer.
+Design an electronic flower which is able to bloom. The middle part of the flower should be able to rotate . The electronic flower should have on and off switch, when switch is turned ON it should be able to rotate and bloom. The periphery and the petals of the flower should be decorated with lights and glitters. The light should glow when switch is turned on. The petals and stem of the flower should be made up of paper with the help of 3D printer.
 
 ## 3.1 QUESTION AND ANSWERS
 
