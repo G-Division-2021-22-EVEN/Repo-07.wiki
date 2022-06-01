@@ -2,17 +2,17 @@ Design an electronic flower which is able to bloom. The middle part of the flowe
 
 ## 3.1 QUESTION AND ANSWERS
 
-|Sl no| QUESTIONS| ANSWERS| constraints\ objectives\functions| 
+|Sl no| QUESTIONS| ANSWERS| Constraints\ Objectives\Functions| 
 |-----|---------|---------|----------------------------------|
-|1| Which color should your electronic flower be?| White| constraint|
-|2| Should it bloom, rotate or both?| Both| constraint|
-|3| Do you want petal to glow?| Yes| function|
-|4| What should be the shape of the petal?| Tulip flower petal| constraint|
-|5| Should it have brightness controlling system?| Yes| objective|
-|6| Should there be any leaves| Yes there should be 1 - 2 leaves| constraint|
-|7| Which material should your petal and leaves to be?| paper or 3D printed| objective|
-|8| Do you want any extra decoration like pearls?| No| objective|
-|9| Should there be plastic pot or wooden pot at the bottom?| Yes| objective|
-|10| Should there be anything to be written or pasted on the pot?| No| objective|
-|11| Do you want music system to present?| No| objective|
+|1| Which color should your electronic flower be?| White| Constraint|
+|2| Should it bloom, rotate or both?| Both| Constraint|
+|3| Do you want petal to glow?| Yes| Function|
+|4| What should be the shape of the petal?| Tulip flower petal| Constraint|
+|5| Should it have brightness controlling system?| Yes| Objective|
+|6| Should there be any leaves| Yes there should be 1 - 2 leaves| Constraint|
+|7| Which material should your petal and leaves to be?| paper or 3D printed| Objective|
+|8| Do you want any extra decoration like pearls?| No| Objective|
+|9| Should there be plastic pot or wooden pot at the bottom?| Yes| Objective|
+|10| Should there be anything to be written or pasted on the pot?| No| Objective|
+|11| Do you want music system to present?| No| Objective|
 
