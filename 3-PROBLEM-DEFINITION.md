@@ -6,7 +6,7 @@ Design an electronic flower which is able to bloom. The middle part of the flowe
 |Sl no| QUESTIONS| ANSWERS| Constraints\ Objectives\Functions| 
 |-----|---------|---------|----------------------------------|
 |1| Which color should your electronic flower be?| White| Constraint|
-|2| Should it bloom, rotate or both?| Both| Constraint|
+|2| Should it bloom, rotate or both?| Both| Function|
 |3| Do you want petal to glow?| Yes| Function|
 |4| What should be the shape of the petal?| Tulip flower petal| Constraint|
 |5| Should it have brightness controlling system?| Yes| Objective|
