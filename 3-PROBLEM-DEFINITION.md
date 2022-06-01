@@ -17,3 +17,34 @@ Design an electronic flower which is able to bloom. The middle part of the flowe
 |10| Should there be anything to be written or pasted on the pot?| No| Objective|
 |11| Do you want music system to present?| No| Objective|
 
+## 3.2 Identifying Objectives
+| SL no| Objectives | 
+|------|------------|
+|1| It can have Brightness controlling system .|
+|2| Petals can be made of paper or 3D printed.|
+|3| It can have or cannot have decoration like pearls.|
+|4| It can have plastic or wooden pot at the bottom.|
+
+## 3.3 Identifying Constraints
+| SL no| Constraints|
+|------|------------|
+|1| The budget of model should not exceed 4000rs|
+|2| It should bloom for 15 seconds and close after 15 seconds|
+|3| The weight of the model should be around 500-700 grams|
+|4| The model should be completed in 2 and half months|
+|5| The colour of the flower should be white|
+|6| It should have 1 to 2 leaves|
+|7| The shape of the petals should be similar to tulip|
+
+## 3.4 Identifying Functions
+|SL no | Functions|
+|------|----------|
+|1| The flower should rotate and bloom|
+|2| The flower should glow|
+|3| The flower should have ON and OFF (switch)|
+|4| The flower should maintain light intensity|
+|5| It should take our commands|
+
+
+
+
